@@ -8,7 +8,7 @@ The winner is decided based on the following rules:
 - Snake drinks Water – Snake wins.
 - Water damages Gun – Water wins.
 - Gun kills Snake – Gun wins.
-- If both the user and computer choose the same option, the game ends in a draw.
+- If both the user and computer choose the same option, the game ends in a draw and displays it's a draw.
 
 ## Technologies Used
 - Python
